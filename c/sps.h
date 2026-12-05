@@ -29,7 +29,7 @@ extern "C" {
 #endif
 
 /* Same value as VERSION and sps.py: the u-connectXpress release it is checked against. */
-#define SPS_VERSION "3.5.0"
+#define SPS_VERSION "3.6.0"
 
 #define SPS_DEFAULT_PACKET_SIZE 244 /* ATT MTU 247 - 3 byte header */
 #define SPS_INITIAL_CREDITS 8       /* credits granted when the link is ready */

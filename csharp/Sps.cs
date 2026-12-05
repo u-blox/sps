@@ -81,7 +81,7 @@ namespace Ublox.Sps
     public sealed class SpsLink
     {
         /// <summary>Same value as the VERSION file: the u-connectXpress release it is checked against.</summary>
-        public const string Version = "3.5.0";
+        public const string Version = "3.6.0";
 
         public const int DefaultPacketSize = 244; // ATT MTU 247 - 3 byte header
         public const int InitialCredits = 8;      // credits granted when the link is ready
