@@ -66,7 +66,7 @@ from enum import IntEnum
 # Tool version. Kept in sync with the u-connectXpress user guide and the
 # latest u-blox module firmware release that this tool has been validated
 # against. The VERSION file holds the same value.
-__version__ = "3.5.0"
+__version__ = "3.6.0"
 
 # =============================================================================
 # SPS Protocol Constants

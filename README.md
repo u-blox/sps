@@ -89,6 +89,7 @@ The version tracks the latest u-connectXpress release that the documentation and
 | Version | Date | Changes |
 |---------|------|---------|
 | unreleased | 2026-10-19 | One folder per language: `c/` (`sps.c`, `sps.h`, `test_sps.c`), `python/` (`sps.py`) and `csharp/`. New C# implementation `csharp/Sps.cs` for both roles behind a small transport interface, with a host test. |
+| 3.6.0 | 2026-12-05 | Version aligned with u-connectXpress 3.6.0 (`VERSION`, `--version`). No protocol changes. |
 | 3.5.0 | 2026-10-19 | Version aligned with u-connectXpress 3.5.0 (`VERSION`, `--version`). New portable C implementation `sps.c`/`sps.h` for both roles with a host test; the C documents describe how to use it instead of embedding a listing. Corrected the UUID byte order for C code. Removed unused import in `sps.py`. |
 | 1.3 | 2026-01-22 | Split into multiple files for easier navigation |
 | 1.2 | 2026-01-22 | Added NORA-B27 support, generalized module references |
